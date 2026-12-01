@@ -1,17 +1,17 @@
 
 body {
-    background-color: #e8f0fe;
+    background-color: black;
     font-family: Arial, sans-serif;
     text-align: center;
     padding: 60px;
 }
 
 h1 {
-    color: #174ea6;
+    color: white;
 }
 
 p {
-    color: #333;
+    color: #0b2f70;
     font-size: 18px;
 }
 
@@ -25,5 +25,5 @@ button {
 }
 
 button:hover {
-    background-color: #0b2f70;
+    background-color: #333;
 }
